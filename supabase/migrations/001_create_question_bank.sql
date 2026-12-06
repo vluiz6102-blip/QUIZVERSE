@@ -21,13 +21,10 @@ create table if not exists public.questions (
   created_at timestamptz not null default now(),
   updated_at timestamptz not null default now(),
   constraint questions_options_four check (
-    jsonb_typeof(options) = 'array' and jsonb_array_length(options) = 4
-  ),
-  constraint questions_options_strings check (
-    not exists (
-      select 1 from jsonb_array_elements(options) item
-      where jsonb_typeof(item) <> 'string' or char_length(trim(item #>> '{}')) = 0
-    )
+    case
+      when jsonb_typeof(options) = 'array' then jsonb_array_length(options) = 4
+      else false
+    end
   ),
   constraint questions_unique_fingerprint unique (fingerprint)
 );
