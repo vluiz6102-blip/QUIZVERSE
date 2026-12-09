@@ -60,6 +60,18 @@ main{padding:0 0 88px}
 .step-no{font:italic 16px var(--serif);color:var(--orange)}
 .step h3{font-size:19px;letter-spacing:-.04em;margin:24px 0 8px}
 .step p{font-size:14px;color:var(--muted);max-width:260px;margin:0}
+.process{padding:78px 0 82px;border-bottom:1px solid var(--line);background:var(--paper2)}
+.process-head{display:grid;grid-template-columns:.72fr 1.28fr;gap:80px;margin-bottom:38px}
+.process-head h2{font-size:clamp(32px,4.4vw,53px);line-height:1.05;letter-spacing:-.065em;margin:0;font-weight:800}
+.process-head h2 em{font-family:var(--serif);font-weight:400;color:var(--orange)}
+.process-head p{max-width:590px;color:#55594f;margin:15px 0 0}
+.process-flow{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.process-item{padding:24px 26px 27px 0}
+.process-item+.process-item{border-left:1px solid var(--line);padding-left:26px}
+.process-item span{font:italic 16px var(--serif);color:var(--orange)}
+.process-item h3{font-size:19px;letter-spacing:-.04em;margin:18px 0 7px}
+.process-item p{font-size:14px;color:var(--muted);margin:0;max-width:290px}
+.process-foot{margin-top:22px;font-size:13px;color:var(--muted);max-width:760px}
 .values{display:grid;grid-template-columns:1fr 1fr;gap:70px;padding:82px 0}
 .values h2{font-size:clamp(30px,4vw,46px);line-height:1.08;letter-spacing:-.06em;margin:0}
 .values h2 em{font-family:var(--serif);font-weight:400;color:var(--orange)}
@@ -95,6 +107,13 @@ footer{padding:23px 0;background:var(--night);border-top:1px solid #ffffff24;col
  .step+.step{border-left:0;border-top:1px solid var(--line)}
  .step h3{margin:12px 0 5px}
  .step p{max-width:440px}
+ .process{padding:62px 0}
+ .process-head{grid-template-columns:1fr;gap:22px;margin-bottom:28px}
+ .process-flow{grid-template-columns:1fr}
+ .process-item{padding:21px 0!important}
+ .process-item+.process-item{border-left:0;border-top:1px solid var(--line)}
+ .process-item h3{margin:10px 0 5px}
+ .process-item p{max-width:460px}
  .values{grid-template-columns:1fr;gap:30px;padding:64px 0}
  .last{padding:48px 0}
  .last-inner{display:block}
@@ -132,6 +151,20 @@ footer{padding:23px 0;background:var(--night);border-top:1px solid #ffffff24;col
    <p>Gosto de resolver as coisas na conversa: explicar o que for necessário, ouvir suas dúvidas e deixar tudo combinado antes de fechar. Sem pressão e sem transformar uma simples negociação numa novela.</p>
    <p>Não sou uma loja e esta página não é uma vitrine de produtos. É só uma forma de me apresentar antes de você chamar pelo anúncio.</p>
    <div class="note">Você não precisa decidir na hora. Pergunte, confira os detalhes e só siga em frente se estiver tudo certo para você.</div>
+  </div>
+ </section>
+ <section class="process">
+  <div class="wrap">
+   <div class="process-head">
+    <div class="section-label">Da procura ao anúncio <span>O cuidado começa antes da venda.</span></div>
+    <div><h2>Eu não anuncio no escuro. <em>Primeiro, eu confiro.</em></h2><p>Quando encontro um item que pretendo vender, não saio publicando imediatamente. Gosto de conhecer o que tenho em mãos e verificar o estado dele antes de colocar um preço e anunciar.</p></div>
+   </div>
+   <div class="process-flow">
+    <article class="process-item"><span>01 / Encontrar</span><h3>Procuro bons itens</h3><p>Estou sempre atento a itens que possam valer a pena colocar à venda. Antes de anunciar, avalio o que encontrei e observo suas condições.</p></article>
+    <article class="process-item"><span>02 / Conferir</span><h3>Testo antes de anunciar</h3><p>Faço testes para verificar o funcionamento e conferir os detalhes do item. Quero saber o que estou oferecendo e ter informações para responder às perguntas.</p></article>
+    <article class="process-item"><span>03 / Anunciar</span><h3>Defino o valor e publico</h3><p>Depois de conferir e testar, considero o estado e o funcionamento para definir um valor. Só então preparo o anúncio e coloco o item à venda.</p></article>
+   </div>
+   <p class="process-foot">Prefiro anunciar sabendo o que estou oferecendo, em vez de deixar para descobrir detalhes só depois que alguém demonstra interesse.</p>
   </div>
  </section>
  <section class="wrap how">
