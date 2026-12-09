@@ -2,469 +2,75 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#090d1b"><meta name="description" content="QUIZVERSE: milhares de caminhos para testar o que você sabe.">
-<title>QUIZVERSE | Seu conhecimento em jogo</title>
+<meta name="theme-color" content="#111827">
+<meta name="description" content="Confira produtos disponíveis, fotos, preços e condições. Fale diretamente pelo WhatsApp.">
+<title>Vitrine | Ofertas e produtos</title>
 <style>
-:root{color-scheme:dark;--bg:#090d1b;--panel:#111a2d;--panel2:#17233a;--line:#263550;--text:#f2f5ff;--muted:#9eacc7;--blue:#78a8ff;--violet:#a78bfa;--green:#57d6ad;--red:#ff718b;--radius:20px}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 12% -10%,#27345c 0,transparent 36%),radial-gradient(ellipse at 100% 30%,#281b4b 0,transparent 32%),var(--bg);color:var(--text);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}button,input,select{font:inherit}button{cursor:pointer}.wrap{max-width:1160px;margin:auto;padding:0 22px}.top{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}.brand{display:flex;gap:11px;align-items:center;font-weight:900;letter-spacing:.11em}.logo{width:38px;height:38px;border-radius:13px;background:linear-gradient(135deg,var(--blue),var(--violet));display:grid;place-items:center;color:#091020;font-weight:1000;font-size:20px;box-shadow:0 8px 30px #758cff40}.nav{display:flex;gap:8px}.nav button,.ghost{background:transparent;border:1px solid transparent;color:var(--muted);padding:10px 14px;border-radius:12px}.nav button.active,.nav button:hover,.ghost:hover{background:#ffffff0c;color:var(--text);border-color:var(--line)}.hero{padding:54px 0 30px;display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}.eyebrow{color:var(--blue);font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.hero h1{font-size:clamp(38px,6vw,66px);line-height:1.02;letter-spacing:-.055em;margin:13px 0 16px;max-width:700px}.grad{background:linear-gradient(90deg,#9bc4ff,#c2a7ff 65%,#e5a8ff);color:transparent;background-clip:text}.sub{color:var(--muted);font-size:17px;max-width:600px}.hero-card{padding:24px;border:1px solid #ffffff18;background:linear-gradient(145deg,#ffffff12,#ffffff05);border-radius:26px;box-shadow:0 24px 80px #0004}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}.stat{background:#ffffff08;border:1px solid #ffffff0c;padding:13px;border-radius:15px}.stat b{font-size:23px;display:block}.stat span{color:var(--muted);font-size:12px}.orb{height:145px;display:grid;place-items:center;font-size:72px;background:radial-gradient(circle,#7c8eff33,transparent 66%);filter:drop-shadow(0 0 25px #8e8aff44)}.section{padding:22px 0 34px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:18px}.section h2{font-size:25px;letter-spacing:-.03em;margin:0}.muted{color:var(--muted)}.tools{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.search{flex:1;min-width:190px;background:#111a2d;border:1px solid var(--line);border-radius:13px;color:var(--text);padding:12px 15px;outline:none}.search:focus{border-color:var(--blue)}.chips{display:flex;gap:8px;flex-wrap:wrap}.chip{padding:8px 12px;border:1px solid var(--line);background:#ffffff06;color:var(--muted);border-radius:999px;font-size:13px}.chip.active{background:#789fff22;color:#c8dcff;border-color:#789fff77}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.tile{border:1px solid var(--line);background:linear-gradient(145deg,#17233a,#10182a);border-radius:17px;padding:15px;text-align:left;color:var(--text);min-height:116px;transition:.18s}.tile:hover{transform:translateY(-3px);border-color:#829fff99;background:#1a2944}.tile .emoji{font-size:23px}.tile strong{display:block;margin:8px 0 2px}.tile small{color:var(--muted)}.primary{border:0;color:#081020;font-weight:850;padding:13px 19px;border-radius:13px;background:linear-gradient(100deg,#8bb9ff,#b6a0ff);box-shadow:0 8px 25px #819fff30}.primary:hover{filter:brightness(1.08);transform:translateY(-1px)}.secondary{border:1px solid var(--line);background:#ffffff09;color:var(--text);padding:12px 16px;border-radius:13px}.modegrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.mode{background:#111a2d;border:1px solid var(--line);border-radius:17px;padding:17px}.mode b{display:block;margin:6px 0}.mode p{font-size:13px;color:var(--muted);margin:0}.hidden{display:none!important}.view{padding:35px 0 70px;min-height:75vh}.quizbox{max-width:780px;margin:auto;background:linear-gradient(145deg,#17233a,#10182a);border:1px solid var(--line);border-radius:24px;padding:clamp(18px,4vw,34px)}.quiztop{display:flex;justify-content:space-between;gap:10px;align-items:center;color:var(--muted);font-size:13px}.progress{height:7px;border-radius:20px;background:#ffffff12;margin:18px 0 26px;overflow:hidden}.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--blue),var(--violet));width:0;transition:width .25s}.qmeta{color:var(--blue);font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}.qmeta.timer-urgent{color:var(--red);animation:timerPulse .55s ease-in-out infinite alternate;text-shadow:0 0 16px #ff718b66}@keyframes timerPulse{to{opacity:.58;transform:scale(1.035)}}.question{font-size:clamp(23px,4vw,32px);line-height:1.2;letter-spacing:-.035em;margin:12px 0 22px}.answers{display:grid;grid-template-columns:1fr 1fr;gap:11px}.answer{min-height:66px;text-align:left;padding:15px;border-radius:14px;border:1px solid var(--line);background:#ffffff08;color:var(--text);display:flex;gap:12px;align-items:center}.answer:hover:not(:disabled){border-color:#8bb9ff99;background:#8bb9ff12}.answer .letter{width:29px;height:29px;flex:none;display:grid;place-items:center;border-radius:9px;background:#ffffff12;color:#c6d6f4;font-weight:800}.answer.correct{border-color:var(--green);background:#57d6ad18}.answer.wrong{border-color:var(--red);background:#ff718b18}.feedback{margin-top:16px;padding:14px;border-radius:13px;background:#ffffff09;color:var(--muted)}.quizactions{display:flex;justify-content:space-between;gap:10px;margin-top:20px}.result{text-align:center;padding:15px 0}.score{font-size:68px;font-weight:900;letter-spacing:-.07em;background:linear-gradient(90deg,#9bc4ff,#c2a7ff);color:transparent;background-clip:text}.result h2{font-size:32px;margin:0}.result p{color:var(--muted)}.result-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:22px}.profilegrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.profilecard{background:#111a2d;border:1px solid var(--line);border-radius:16px;padding:18px}.profilecard b{font-size:26px;display:block}.credits{max-width:700px;margin:30px auto;text-align:center;background:#111a2d;border:1px solid var(--line);border-radius:24px;padding:35px}.credits .avatar{width:76px;height:76px;margin:auto;border-radius:24px;display:grid;place-items:center;font-size:30px;font-weight:900;background:linear-gradient(135deg,var(--blue),var(--violet));color:#091020}.footer{border-top:1px solid #ffffff12;padding:22px 0;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#202d47;border:1px solid var(--line);padding:11px 16px;border-radius:12px;box-shadow:0 10px 35px #0008;z-index:5}.select{background:#111a2d;color:var(--text);border:1px solid var(--line);border-radius:12px;padding:10px}.empty{padding:35px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:17px;grid-column:1/-1}
-@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:35px}.hero-card{display:none}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.modegrid{grid-template-columns:repeat(2,1fr)}.nav button{padding:8px}.nav{gap:0}.wrap{padding:0 16px}}@media(max-width:460px){.brand{font-size:13px}.nav button{font-size:12px;padding:8px 9px}.grid{gap:9px}.tile{padding:12px;min-height:108px}.answers{grid-template-columns:1fr}.profilegrid{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}.stats{gap:6px}.stat{padding:10px}.stat b{font-size:19px}}
-
-/* OBSIDIAN GOLD · identidade visual */
-:root{
- color-scheme:dark;
- --bg:#111111;--panel:#202020;--panel2:#292929;--line:#39352d;
- --text:#F5F1E8;--muted:#AAA49A;--blue:#D8B66A;--violet:#F0DDAA;
- --green:#75C6A0;--red:#E78378;--radius:16px;
- --gold:#D8B66A;--gold-soft:#F0DDAA;--ink:#111111;
-}
-html{scroll-behavior:smooth}
-body{
- background:var(--bg);color:var(--text);
- font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
- font-size:15px;line-height:1.6;letter-spacing:.005em;
-}
-::selection{background:#D8B66A55;color:#fff}
-button{transition:background .18s ease,border-color .18s ease,color .18s ease,transform .18s ease,box-shadow .18s ease}
-.wrap{max-width:1200px;padding-left:28px;padding-right:28px}
-.top{
- height:82px;border-bottom:1px solid #D8B66A25;
- position:relative;background:#111111;
-}
-.brand{gap:13px;letter-spacing:.16em;font-size:14px}
-.logo{
- width:39px;height:39px;border-radius:11px;background:var(--gold);
- color:#15130f;box-shadow:none;font-family:Georgia,serif;font-size:23px;
-}
-.nav{gap:5px}
-.nav button{
- padding:10px 15px;border-radius:8px;font-size:13px;font-weight:600;
- letter-spacing:.02em;color:#AAA49A;
-}
-.nav button.active,.nav button:hover{
- background:#D8B66A12;color:var(--gold-soft);border-color:#D8B66A35;
-}
-.hero{padding:76px 0 56px;grid-template-columns:1.12fr .88fr;gap:56px}
-.eyebrow{color:var(--gold);font-size:10px;letter-spacing:.2em;font-weight:800}
-.hero h1{
- font-family:Georgia,"Times New Roman",serif;font-weight:500;
- font-size:clamp(42px,5.5vw,68px);line-height:1.06;letter-spacing:-.045em;
- margin:18px 0 19px;max-width:720px;
-}
-.grad{background:none;color:var(--gold-soft);font-style:italic}
-.sub{color:#B5AFA5;font-size:16px;line-height:1.8;max-width:560px}
-.tools{gap:12px;margin:24px 0}
-.primary{
- background:var(--gold);color:#17140e;border:1px solid var(--gold);
- border-radius:8px;padding:13px 21px;box-shadow:none;font-size:13px;
- letter-spacing:.025em;font-weight:800;
-}
-.primary:hover{background:var(--gold-soft);border-color:var(--gold-soft);box-shadow:0 8px 24px #D8B66A20;transform:translateY(-2px)}
-.secondary{
- background:transparent;border:1px solid #6C6047;color:var(--gold-soft);
- border-radius:8px;padding:12px 18px;font-size:13px;font-weight:650;
-}
-.secondary:hover{background:#D8B66A12;border-color:var(--gold)}
-.hero-card{
- padding:27px;border:1px solid #D8B66A35;background:#191919;
- border-radius:14px;box-shadow:none;position:relative;overflow:hidden;
-}
-.hero-card:before{content:"";display:block;height:2px;width:54px;background:var(--gold);margin-bottom:20px}
-.orb{
- height:125px;font-size:64px;color:var(--gold);
- background:radial-gradient(circle,#D8B66A18,transparent 68%);
- filter:none;
-}
-.stats{gap:9px;margin-top:22px}
-.stat{background:#242321;border:1px solid #ffffff0b;padding:14px;border-radius:9px}
-.stat b{font-family:Georgia,serif;font-size:26px;font-weight:500;color:var(--gold-soft)}
-.stat span{color:#A9A297;font-size:11px;letter-spacing:.025em}
-.section{padding:27px 0 42px}
-.section-head{margin-bottom:21px}
-.section h2{font-family:Georgia,"Times New Roman",serif;font-size:29px;font-weight:500;letter-spacing:-.025em}
-.search,.select{
- background:#1b1b1b;border:1px solid #403b32;border-radius:8px;
- color:var(--text);padding:13px 15px;
-}
-.search:focus,.select:focus{border-color:var(--gold);outline:2px solid #D8B66A20}
-.chips{gap:7px;margin:15px 0}
-.chip{
- border:1px solid #39352d;background:transparent;color:#AAA49A;
- border-radius:7px;padding:8px 12px;font-size:12px;
-}
-.chip.active,.chip:hover{background:#D8B66A16;color:var(--gold-soft);border-color:#8B7548}
-.grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
-.tile{
- border:1px solid #35322c;background:#1b1b1b;border-radius:11px;
- padding:17px;text-align:left;min-height:122px;box-shadow:none;
-}
-.tile:hover{
- transform:translateY(-2px);border-color:#A58A52;background:#24221e;
-}
-.tile .emoji{font-size:20px;filter:saturate(.75)}
-.tile strong{font-size:14px;font-weight:700;margin:10px 0 3px;letter-spacing:.005em}
-.tile small{font-size:11px;color:#9D978D;letter-spacing:.035em}
-.modegrid{gap:13px}
-.mode{
- width:100%;text-align:left;color:var(--text);background:#1b1b1b;
- border:1px solid #39352d;border-radius:11px;padding:19px;
-}
-.mode:hover{border-color:#A58A52;background:#24221e;transform:translateY(-2px)}
-.mode span{font-size:19px;filter:grayscale(.25)}
-.mode b{font-size:14px;font-weight:750;margin:9px 0 4px}
-.mode p{font-size:12px;line-height:1.65;color:#A9A297}
-.view{padding:46px 0 78px}
-.quizbox{
- max-width:790px;background:#1b1b1b;border:1px solid #514632;
- border-radius:15px;padding:clamp(22px,4vw,42px);box-shadow:0 20px 60px #0003;
-}
-.quiztop{font-size:12px;letter-spacing:.035em;color:#AAA49A}
-.progress{height:4px;background:#38342d;margin:22px 0 30px;border-radius:2px}
-.progress i{background:var(--gold);border-radius:2px}
-.qmeta{color:var(--gold);font-size:10px;letter-spacing:.18em}
-.question{
- font-family:Georgia,"Times New Roman",serif;font-size:clamp(25px,4vw,36px);
- line-height:1.25;letter-spacing:-.025em;font-weight:500;margin:16px 0 28px;
-}
-.answers{gap:12px}
-.answer{
- min-height:67px;padding:14px 16px;border-radius:9px;
- border:1px solid #3c3932;background:#22211f;color:#F2EEE5;
- font-size:14px;line-height:1.45;
-}
-.answer:hover:not(:disabled){border-color:#A58A52;background:#2b2821}
-.answer .letter{
- width:30px;height:30px;border-radius:7px;background:#353129;
- color:var(--gold-soft);font-size:12px;
-}
-.answer.correct{border-color:#75C6A0;background:#75C6A012}
-.answer.wrong{border-color:#E78378;background:#E7837812}
-.feedback{background:#25231f;border:1px solid #3b372f;border-radius:9px;color:#C1BAAE;line-height:1.7}
-.quizactions{margin-top:24px}
-.ghost{border-radius:8px;padding:10px 13px}
-.ghost:hover{background:#D8B66A12;color:var(--gold-soft)}
-.score{font-family:Georgia,serif;font-size:76px;font-weight:500;color:var(--gold-soft);background:none}
-.result h2{font-family:Georgia,serif;font-size:34px;font-weight:500}
-.result p{color:#B5AFA5;line-height:1.7}
-.profilegrid{gap:13px}
-.profilecard{background:#1b1b1b;border:1px solid #39352d;border-radius:11px;padding:21px}
-.profilecard b{font-family:Georgia,serif;color:var(--gold-soft);font-size:30px;font-weight:500}
-.credits{background:#1b1b1b;border:1px solid #514632;border-radius:14px;padding:44px}
-.credits .avatar{border-radius:12px;background:var(--gold);color:#17140e;font-family:Georgia,serif}
-.footer{border-color:#D8B66A25;padding-top:25px;padding-bottom:25px;color:#89847B}
-.toast{background:#24221e;border:1px solid #8B7548;color:#F5F1E8;border-radius:9px}
-.empty{border-color:#514632;color:#AAA49A;border-radius:10px}
-button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-@media(max-width:800px){
- .wrap{padding-left:19px;padding-right:19px}
- .hero{padding:53px 0 35px;gap:28px}
- .hero-card{display:block;padding:19px}
- .orb{height:85px;font-size:48px}
- .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
- .modegrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
- .nav button{padding:9px 11px}
-}
-@media(max-width:520px){
- .top{height:70px}
- .brand{font-size:12px;letter-spacing:.12em;gap:9px}
- .logo{width:34px;height:34px}
- .nav button{font-size:11px;padding:8px 8px}
- .wrap{padding-left:15px;padding-right:15px}
- .hero{padding:42px 0 25px}
- .hero h1{font-size:43px;line-height:1.08}
- .sub{font-size:14px}
- .hero-card{padding:16px}
- .stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
- .stat{padding:10px 8px}
- .stat b{font-size:21px}
- .stat span{font-size:10px}
- .section{padding:23px 0 32px}
- .section h2{font-size:25px}
- .tools{gap:8px}
- .search{min-width:100%;width:100%}
- .select{width:100%}
- .grid{gap:8px}
- .tile{min-height:105px;padding:12px;border-radius:9px}
- .tile strong{font-size:13px}
- .modegrid{gap:8px}
- .mode{padding:14px}
- .mode p{font-size:11px}
- .quizbox{padding:20px 16px;border-radius:12px}
- .question{font-size:27px;margin:14px 0 22px}
- .answers{grid-template-columns:1fr;gap:9px}
- .answer{min-height:58px;padding:12px}
- .quiztop{font-size:11px}
- .quizactions{margin-top:18px}
- .score{font-size:64px}
- .result h2{font-size:28px}
- .result-actions{flex-direction:column}
- .result-actions button{width:100%}
- .profilegrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
- .profilecard{padding:13px 9px}
- .profilecard b{font-size:23px}
- .profilecard span{font-size:10px;display:block;line-height:1.4}
- .credits{padding:30px 17px}
- .credits h1{font-size:32px!important}
- .footer{font-size:11px}
-}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
-
-
-/* RESPONSIVE LAYOUT FIX · desktop, tablet and mobile */
-*,*::before,*::after{box-sizing:border-box}
-html,body{width:100%;max-width:100%;overflow-x:hidden}
-body{overflow-wrap:break-word}
-.wrap{width:min(100%,1200px);min-width:0}
-main,.hero,.hero>div,.hero-card,.section,.section-head,.quizbox{min-width:0}
-.hero{grid-template-columns:minmax(0,1.15fr) minmax(300px,.85fr);align-items:center;gap:clamp(24px,4vw,54px)}
-.hero-card{display:block;min-width:0}
-.hero-card .eyebrow{display:block;line-height:1.45;margin:0 0 12px}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.stat{min-width:0;display:flex;flex-direction:column;justify-content:center;gap:5px}
-.stat b,.stat span{min-width:0;overflow-wrap:anywhere}
-.stat b{font-size:clamp(21px,2.2vw,27px);line-height:1.15}
-.stat span{font-size:11px;line-height:1.4}
-.top{display:flex;flex-wrap:wrap;gap:12px;min-width:0}
-.brand{flex-shrink:0;white-space:nowrap}
-.nav{display:flex;flex-wrap:wrap;min-width:0;justify-content:flex-end}
-.nav button{white-space:nowrap}
-.tools>*{min-width:0;max-width:100%}
-.search{width:auto}
-.grid,.modegrid,.answers,.profilegrid{min-width:0}
-.tile,.mode,.answer{min-width:0;overflow-wrap:anywhere}
-.answer span:last-child{min-width:0;overflow-wrap:anywhere}
-.quiztop{flex-wrap:wrap}
-.quizactions{flex-wrap:wrap}
-.quizactions>*{min-width:0}
-.footer>*{min-width:0}
-@media(max-width:900px){
- .wrap{padding-left:22px;padding-right:22px}
- .hero{grid-template-columns:minmax(0,1fr);gap:22px;padding:46px 0 34px}
- .hero-card{display:block;width:100%;padding:22px}
- .orb{height:76px;font-size:45px}
- .stats{grid-template-columns:repeat(3,minmax(0,1fr))}
- .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
- .modegrid{grid-template-columns:repeat(2,minmax(0,1fr))}
-}
-@media(max-width:600px){
- .wrap{padding-left:17px;padding-right:17px}
- .top{height:auto;min-height:0;padding-top:13px;padding-bottom:12px;align-items:center;row-gap:11px}
- .brand{font-size:12px;letter-spacing:.13em}
- .logo{width:34px;height:34px}
- .nav{width:100%;justify-content:space-between;gap:5px}
- .nav button{flex:1 1 auto;padding:9px 7px;font-size:11px;text-align:center}
- .hero{padding:34px 0 27px;gap:20px}
- .hero h1{font-size:clamp(36px,10vw,46px);line-height:1.08;letter-spacing:-.04em}
- .sub{font-size:14px;line-height:1.65}
- .tools{display:flex;flex-wrap:wrap;gap:9px}
- .tools button{flex:1 1 145px;min-height:44px}
- .hero-card{padding:18px;border-radius:12px}
- .hero-card:before{margin-bottom:14px}
- .orb{height:54px;font-size:34px}
- .hero-card .eyebrow{font-size:10px;letter-spacing:.14em;margin-bottom:12px}
- .stats{grid-template-columns:minmax(0,1fr);gap:8px;margin-top:12px}
- .stat{display:grid;grid-template-columns:62px minmax(0,1fr);align-items:center;gap:12px;padding:11px 13px}
- .stat b{font-size:22px;line-height:1}
- .stat span{font-size:12px;line-height:1.35}
- .section{padding:22px 0 30px}
- .section-head{display:flex;align-items:flex-start;flex-direction:column;gap:7px}
- .section h2{font-size:24px;line-height:1.2}
- .tools .search,.tools .select{width:100%;flex:1 1 100%;min-height:44px}
- .chips{max-width:100%;overflow-x:auto;flex-wrap:nowrap;padding:2px 0 8px}
- .chip{flex:0 0 auto;white-space:nowrap}
- .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
- .tile{min-height:112px;padding:12px}
- .tile strong{font-size:13px;line-height:1.3;overflow-wrap:anywhere}
- .tile small{font-size:10px;line-height:1.3}
- .modegrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
- .mode{padding:14px}
- .mode b{font-size:13px;line-height:1.3}
- .mode p{font-size:11px;line-height:1.5}
- .view{padding:24px 0 48px}
- .quizbox{width:100%;padding:19px 15px;border-radius:12px}
- .quiztop{font-size:11px;line-height:1.45}
- .progress{margin:16px 0 22px}
- .question{font-size:clamp(24px,7vw,29px);line-height:1.25;margin:13px 0 20px;overflow-wrap:anywhere}
- .answers{grid-template-columns:minmax(0,1fr);gap:9px}
- .answer{width:100%;min-height:56px;padding:11px 12px;font-size:13px}
- .feedback{font-size:13px;line-height:1.6}
- .quizactions{gap:8px}
- .quizactions button{padding:11px 13px}
- .profilegrid{grid-template-columns:minmax(0,1fr);gap:9px}
- .profilecard{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px}
- .profilecard b{font-size:24px}
- .profilecard span{font-size:12px;text-align:right}
- .credits{margin:18px auto;padding:27px 17px}
- .footer{gap:8px;line-height:1.5}
-}
-@media(max-width:360px){
- .wrap{padding-left:13px;padding-right:13px}
- .brand{font-size:11px}
- .nav button{font-size:10px;padding:8px 5px}
- .hero h1{font-size:35px}
- .grid,.modegrid{grid-template-columns:minmax(0,1fr)}
- .tile{min-height:90px}
- .stat{grid-template-columns:54px minmax(0,1fr)}
-}
-@media(min-width:901px){
- .hero{grid-template-columns:minmax(0,1.15fr) minmax(330px,.85fr)}
- .hero-card{display:block}
- .stats{grid-template-columns:repeat(3,minmax(0,1fr))}
- .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
- .modegrid{grid-template-columns:repeat(4,minmax(0,1fr))}
-}
-
-
-/* Interaction and feedback */
-button{transition:transform .18s ease,border-color .18s ease,background .18s ease,box-shadow .18s ease}
-button:active{transform:scale(.97)}
-button:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
-.tile:hover,.mode:hover{transform:translateY(-3px);border-color:#8eb5ff88;box-shadow:0 12px 32px #0003}
-.answer{position:relative;overflow:hidden;transition:transform .2s,border-color .2s,background .2s,box-shadow .2s}
-.answer:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 8px 22px #0003}
-.answer.correct{animation:answerCorrect .48s ease;box-shadow:0 0 26px #57d6ad22}
-.answer.wrong{animation:answerWrong .38s ease}
-.quizbox{animation:quizEnter .35s ease both}
-.question{animation:questionIn .35s ease both}
-.feedback{animation:feedbackIn .28s ease both}
-.primary:hover,.secondary:hover{transform:translateY(-2px);box-shadow:0 8px 24px #0003}
-#fx-layer{position:fixed;inset:0;pointer-events:none;z-index:99;overflow:hidden}
-.fx-particle{position:absolute;width:9px;height:13px;border-radius:3px;top:-20px;animation:confettiFall 1.35s ease-out forwards}
-.quiz-tools{display:flex;justify-content:flex-end;margin:0 0 12px}
-.sound-toggle{border:1px solid var(--line);background:#ffffff08;color:var(--muted);padding:7px 11px;border-radius:999px;font-size:12px}
-.sound-toggle[aria-pressed=true]{color:var(--green);border-color:#57d6ad66}
-.director-panel{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;padding:17px;border:1px solid #a78bfa35;border-radius:17px;background:linear-gradient(120deg,#a78bfa12,#78a8ff08);margin-top:14px}
-.director-icon{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:#a78bfa20;font-size:22px}
-.director-panel p{margin:4px 0 0;color:var(--muted);font-size:13px}
-.director-panel strong{font-size:14px}
-.category-intro{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:12px 0}
-.category-intro small{color:var(--muted)}
-@keyframes answerCorrect{0%{transform:scale(1)}35%{transform:scale(1.025)}100%{transform:scale(1)}}
-@keyframes answerWrong{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}55%{transform:translateX(5px)}80%{transform:translateX(-2px)}}
-@keyframes quizEnter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
-@keyframes questionIn{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
-@keyframes feedbackIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
-@keyframes confettiFall{to{transform:translate3d(var(--drift),105vh,0) rotate(720deg);opacity:0}}
-@media(max-width:600px){.director-panel{grid-template-columns:1fr;gap:8px}.category-intro{align-items:flex-start;flex-direction:column}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
-
+:root{--bg:#f5f6f8;--paper:#fff;--ink:#172033;--muted:#687386;--line:#e6e9ef;--blue:#2459d3;--blue2:#173f9e;--green:#16845d;--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}button,input,select{font:inherit}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:-.03em}.mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(145deg,#3976f6,#1744aa);color:#fff;display:grid;place-items:center;font-weight:900;box-shadow:0 7px 18px #2459d333}
+.nav-right{display:flex;align-items:center;gap:10px}.location{color:var(--muted);font-size:13px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:11px;padding:11px 16px;background:var(--blue);color:white;font-weight:750;cursor:pointer;transition:.18s}.btn:hover{background:var(--blue2);transform:translateY(-1px)}.btn-outline{background:white;color:var(--ink);border:1px solid var(--line)}.btn-outline:hover{background:#f5f7fb;color:var(--ink)}
+.hero{padding:58px 0 38px;background:linear-gradient(120deg,#101c34,#1c3970);color:white;overflow:hidden;position:relative}
+.hero:after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;right:-100px;top:-240px;background:#6e9cff22;box-shadow:0 0 0 55px #6e9cff0c,0 0 0 110px #6e9cff08}
+.hero-inner{position:relative;z-index:1;max-width:730px}.eyebrow{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#b9ceff;font-weight:800}
+h1{font-size:clamp(36px,6vw,58px);line-height:1.04;letter-spacing:-.055em;margin:14px 0}.hero p{color:#d6e1f7;max-width:570px;font-size:16px;margin:0 0 24px}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap}.hero .btn{background:white;color:#173f9e}.hero .btn-outline{background:#ffffff12;color:white;border-color:#ffffff35}
+main{padding:34px 0 65px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:18px}h2{font-size:25px;letter-spacing:-.04em;margin:0}.muted{color:var(--muted)}.count{font-size:13px;color:var(--muted)}
+.toolbar{display:flex;gap:10px;margin:18px 0 16px}.search{flex:1;min-width:0;border:1px solid var(--line);border-radius:12px;padding:13px 15px;background:white;outline:none}.search:focus{border-color:#7da1f4;box-shadow:0 0 0 3px #2459d314}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}.filter{border:1px solid var(--line);border-radius:999px;background:white;color:#536075;padding:8px 13px;font-size:13px;cursor:pointer}.filter.active,.filter:hover{background:#eaf0ff;border-color:#b8cbff;color:#1b4bb4}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.product{background:white;border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:.2s;display:flex;flex-direction:column}.product:hover{transform:translateY(-3px);box-shadow:0 14px 32px #1720330d;border-color:#d4dbea}
+.photo{aspect-ratio:4/3;background:linear-gradient(135deg,#edf1f7,#e4eaf4);display:grid;place-items:center;overflow:hidden;position:relative}.photo img{width:100%;height:100%;object-fit:cover}.photo-placeholder{font-size:36px;color:#9aa8bd}.status{position:absolute;top:12px;left:12px;background:#fff;border:1px solid #e7ebf2;border-radius:999px;padding:5px 9px;font-size:11px;font-weight:800;color:#4c5a70}.status.sold{background:#fff1f0;color:#b6423d}
+.product-info{padding:16px;display:flex;flex-direction:column;flex:1}.category{font-size:11px;color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:.1em}.product h3{font-size:17px;line-height:1.3;margin:7px 0}.description{color:var(--muted);font-size:13px;margin:0 0 14px;flex:1}.price{font-size:23px;font-weight:850;letter-spacing:-.04em;margin:0 0 13px}.product .btn{width:100%}
+.empty{grid-column:1/-1;background:white;border:1px dashed #cbd3e0;border-radius:16px;padding:45px 20px;text-align:center}.empty-icon{font-size:32px;margin-bottom:8px}.empty h3{margin:0 0 6px}.empty p{color:var(--muted);margin:0}
+.info-strip{margin-top:28px;background:#eaf0ff;border:1px solid #d9e4ff;border-radius:15px;padding:18px 20px;display:flex;gap:14px;align-items:center}.info-icon{width:40px;height:40px;border-radius:12px;background:#d8e4ff;color:#2459d3;display:grid;place-items:center;font-weight:900;flex:none}.info-strip p{margin:0;color:#41516d;font-size:13px}
+footer{background:#111c31;color:#d8e1f1;padding:28px 0}.foot{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}.foot small{color:#9baac4}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:45px 0 34px}}
+@media(max-width:540px){.wrap{width:min(100% - 28px,1120px)}.nav{height:62px}.location{display:none}.nav .btn{padding:9px 11px;font-size:12px}.hero{padding:40px 0 32px}.hero p{font-size:14px}.hero .btn{padding:11px 13px;font-size:13px}.section-head{align-items:start;flex-direction:column}.toolbar{flex-direction:column}.grid{grid-template-columns:1fr 1fr;gap:9px}.product-info{padding:12px}.product h3{font-size:14px}.description{font-size:12px}.price{font-size:19px}.product .btn{font-size:12px;padding:10px 8px}.photo{aspect-ratio:1/1}.status{font-size:10px;top:8px;left:8px}.info-strip{align-items:flex-start;padding:14px}.foot{align-items:flex-start;flex-direction:column}}
+@media(max-width:360px){.grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<header class="wrap top"><div class="brand"><div class="logo">Q</div><span>QUIZVERSE</span></div><nav class="nav"><button class="active" data-nav="home">Início</button><button data-nav="profile">Meu progresso</button><button data-nav="credits">Créditos</button><button id="globalSound" class="sound-toggle" type="button" aria-pressed="true">♫ Som ligado</button></nav></header>
-<main class="wrap">
-<section id="home">
-<div class="hero"><div><div class="eyebrow">Conhecimento em modo jogo</div><h1>Seu próximo acerto está no <span class="grad">QUIZVERSE.</span></h1><p class="sub">Futebol, ciência, memes, matemática e muito mais. Escolha um tema, encare as pegadinhas e descubra até onde você consegue chegar.</p><div class="tools"><button class="primary" id="quickStart">Começar desafio</button><button class="secondary" id="dailyStart">Desafio diário</button></div></div><div class="hero-card"><div class="orb">✦</div><div class="eyebrow">Seu universo de perguntas</div><div class="stats"><div class="stat"><b>200+</b><span>temas catalogados</span></div><div class="stat"><b>4</b><span>alternativas</span></div><div class="stat"><b>5</b><span>níveis de desafio</span></div></div></div></div>
-<section class="section"><div class="section-head"><div><div class="eyebrow">Escolha seu estilo</div><h2>Modos de jogo</h2></div></div><div class="modegrid">
-<button class="mode" data-mode="classic"><span>🎯</span><b>Clássico</b><p>10 perguntas, quatro opções e uma resposta certa.</p></button><button class="mode" data-mode="survival"><span>❤️</span><b>Sobrevivência</b><p>Três vidas. Errou, perdeu uma. Até onde vai?</p></button><button class="mode" data-mode="timed"><span>⏱️</span><b>Contra o tempo</b><p>Responda antes que o relógio zere.</p></button><button class="mode" data-mode="infinite"><span>♾️</span><b>Infinito</b><p>Uma sequência sem fim de perguntas.</p></button>
+<header><div class="wrap nav">
+<a class="brand" href="#"><span class="mark">V</span><span id="storeName">Vitrine de Ofertas</span></a>
+<div class="nav-right"><span class="location" id="storeLocation">Pato Branco • PR</span><a class="btn" id="headerContact" href="#contato">Falar com vendedor</a></div>
+</div></header>
+<section class="hero"><div class="wrap hero-inner">
+<div class="eyebrow">Compra direta • Atendimento rápido</div>
+<h1>Encontre sua próxima <span style="color:#a9c4ff">boa compra.</span></h1>
+<p>Veja os produtos disponíveis, confira fotos e valores e fale diretamente para tirar dúvidas ou combinar a negociação.</p>
+<div class="hero-actions"><a class="btn" href="#produtos">Ver produtos <span aria-hidden="true">↓</span></a><a class="btn btn-outline" id="heroContact" href="#contato">Entrar em contato</a></div>
 </div></section>
-<section class="section"><div class="section-head"><div><div class="eyebrow">Explore mais de 200 assuntos</div><h2>Escolha uma categoria</h2></div><span class="muted" id="categoryCount">220 temas</span></div><div class="tools"><input class="search" id="search" placeholder="Buscar futebol, ciência, memes..." aria-label="Buscar categoria"><select class="select" id="difficulty"><option value="easy">Fácil</option><option value="medium" selected>Médio</option><option value="hard">Difícil</option><option value="insane">Insano</option><option value="impossible">Impossível</option></select></div><div class="category-intro"><small>Filtre por área ou pesquise um assunto diretamente.</small><small>Toque em um tema para jogar</small></div><div class="chips" id="filters"></div><div class="grid" id="categories"></div></section>
-<section class="section"><div class="section-head"><div><div class="eyebrow">Ajuste a experiência</div><h2>O diretor de desafio</h2></div></div><div class="mode"><b>🧠 Diretor adaptativo QUIZVERSE</b><p>Analisa seu histórico por tema, taxa de acerto, sequência, dificuldade e velocidade de resposta. Ajusta recomendações de nível e identifica onde você precisa evoluir. A análise acontece neste aparelho.</p><div class="director-panel" id="directorPanel"><div class="director-icon">🧠</div><div><strong id="directorTitle">Conhecendo seu estilo de jogo</strong><p id="directorText">Responda algumas perguntas para o diretor identificar seu ritmo e calibrar os próximos desafios.</p></div></div></div></section>
-</section>
-<section id="quiz" class="view hidden"><div class="quizbox" id="quizbox"></div></section>
-<section id="profile" class="view hidden"><div class="section-head"><div><div class="eyebrow">Sua jornada</div><h2>Meu progresso</h2></div><button class="secondary" id="resetProgress">Zerar progresso</button></div><div class="profilegrid" id="profileStats"></div><section class="section"><h2>Últimos desafios</h2><div id="history"></div></section></section>
-<section id="credits" class="view hidden"><div class="credits"><div class="avatar">VL</div><div class="eyebrow" style="margin-top:20px">Criado por</div><h1 style="font-size:38px;margin:5px 0">Victor Luiz</h1><p class="muted">QUIZVERSE · Um universo de conhecimento em forma de jogo.</p><p class="muted" style="font-size:13px">Conceito, produto e desenvolvimento.</p></div></section>
-</main><footer class="wrap footer"><span>QUIZVERSE © 2026</span><span>Aprender também pode ser uma disputa.</span></footer><div id="toast" class="toast hidden" role="status"></div>
+<main class="wrap" id="produtos">
+<div class="section-head"><div><div class="eyebrow" style="color:#2459d3;margin-bottom:6px">Catálogo atualizado</div><h2>Produtos disponíveis</h2></div><span class="count" id="resultCount">0 produtos</span></div>
+<div class="toolbar"><input class="search" id="search" type="search" placeholder="Buscar produto..." aria-label="Buscar produto"></div>
+<div class="filters" id="filters"></div>
+<div class="grid" id="catalog"></div>
+<div class="info-strip"><div class="info-icon">i</div><p><strong>Negociação transparente:</strong> confirme disponibilidade, estado do produto e formas de entrega diretamente com o vendedor antes de fechar negócio.</p></div>
+</main>
+<footer id="contato"><div class="wrap foot"><div><strong id="footerName">Vitrine de Ofertas</strong><br><small id="footerLocation">Pato Branco • Paraná</small></div><div><a class="btn" id="footerContact" href="#produtos">Conversar pelo WhatsApp</a></div><small>© <span id="year"></span> • Todos os direitos reservados.</small></div></footer>
 <script>
-const categoryNames = [
-["⚽","Futebol","Esportes"],["🏀","Basquete","Esportes"],["🏐","Vôlei","Esportes"],["🎾","Tênis","Esportes"],["🏎️","Fórmula 1","Esportes"],["🥊","Lutas e UFC","Esportes"],["🏁","Automobilismo","Esportes"],["🏊","Natação","Esportes"],["🏃","Atletismo","Esportes"],["🏏","Críquete","Esportes"],["⚾","Beisebol","Esportes"],["🏉","Rugby","Esportes"],["♟️","Xadrez","Jogos"],["🎮","Games","Entretenimento"],["🕹️","Games retrô","Entretenimento"],["🧩","Quebra-cabeças","Jogos"],["🎬","Cinema","Entretenimento"],["📺","Séries","Entretenimento"],["🍥","Animes","Entretenimento"],["📚","Mangás","Entretenimento"],["🎵","Música","Entretenimento"],["🎤","Artistas","Entretenimento"],["😂","Memes","Internet"],["🌐","Internet","Internet"],["📱","Tecnologia","Tecnologia"],["💻","Computadores","Tecnologia"],["🤖","Inteligência artificial","Tecnologia"],["📷","Fotografia","Tecnologia"],["🔐","Cibersegurança","Tecnologia"],["🧠","Ciência","Ciências"],["🧬","Biologia","Ciências"],["⚗️","Química","Ciências"],["🪐","Astronomia","Ciências"],["⚛️","Física","Ciências"],["🦴","Corpo humano","Ciências"],["🌋","Geologia","Ciências"],["🌦️","Clima","Ciências"],["🌱","Ecologia","Ciências"],["🧮","Matemática","Exatas"],["📐","Geometria","Exatas"],["📊","Estatística","Exatas"],["🧑‍💻","Programação","Tecnologia"],["🗣️","Idiomas","Conhecimento"],["🇧🇷","Português","Conhecimento"],["🇬🇧","Inglês","Conhecimento"],["🏛️","História","Humanas"],["🌍","Geografia","Humanas"],["🧠","Filosofia","Humanas"],["🖼️","Arte","Humanas"],["📖","Literatura","Humanas"],["💰","Economia","Conhecimento"],["⚖️","Direito","Conhecimento"],["🗳️","Política","Conhecimento"],["🍳","Culinária","Cotidiano"],["🍫","Comidas","Cotidiano"],["🌎","Países e capitais","Geografia"],["🚗","Carros","Cotidiano"],["✈️","Aviação","Cotidiano"],["🐾","Animais","Natureza"],["🦖","Dinossauros","Natureza"],["🌊","Oceanos","Natureza"],["🌳","Plantas","Natureza"],["🐦","Aves","Natureza"],["🐈","Gatos","Natureza"],["🐕","Cães","Natureza"],["🧪","Invenções","Ciências"],["🏆","Olimpíadas","Esportes"],["🥇","Copa do Mundo","Esportes"],["🇧🇷","Futebol brasileiro","Esportes"],["🌟","Futebol europeu","Esportes"],["🧤","Goleiros","Esportes"],["📋","Regras do futebol","Esportes"],["🧠","Tática no futebol","Esportes"],["🎯","Curiosidades","Conhecimento"],["🧭","Mitologia","Humanas"],["🏺","História antiga","Humanas"],["⚔️","Idade Média","Humanas"],["🚀","Exploração espacial","Ciências"],["🛰️","Satélites","Ciências"],["🧫","Microbiologia","Ciências"],["🧠","Neurociência","Ciências"],["🩻","Anatomia","Ciências"],["🧑‍⚕️","Saúde geral","Ciências"],["🧾","Empreendedorismo","Conhecimento"],["📈","Investimentos","Conhecimento"],["🛍️","Marcas","Cotidiano"],["👟","Moda","Cotidiano"],["🏠","Arquitetura","Humanas"],["🛠️","Engenharia","Exatas"],["🔋","Eletrônica","Tecnologia"],["📡","Redes","Tecnologia"],["🧱","Minecraft","Games"],["🚘","GTA","Games"],["⚔️","RPG","Games"],["👾","Nintendo","Games"],["🎮","PlayStation","Games"],["🟩","Xbox","Games"],["🧙","Fantasia","Entretenimento"],["🦸","Super-heróis","Entretenimento"],["🪄","Harry Potter","Entretenimento"],["🚢","One Piece","Entretenimento"],["🍃","Naruto","Entretenimento"],["🦇","DC Comics","Entretenimento"],["🕷️","Marvel","Entretenimento"],["👻","Terror","Entretenimento"],["💞","Romance","Entretenimento"],["🎭","Comédia","Entretenimento"],["📰","Notícias e atualidades","Conhecimento"],["🧩","Lógica","Exatas"],["🔢","Números","Exatas"],["➗","Aritmética","Exatas"],["📉","Probabilidade","Exatas"],["🧠","Memória","Jogos"],["🔎","Detetive","Jogos"],["🧭","Bandeiras","Geografia"],["🏙️","Cidades","Geografia"],["🏔️","Montanhas","Geografia"],["🏝️","Ilhas","Geografia"],["🗺️","Mapas","Geografia"],["🚆","Transportes","Cotidiano"],["🛵","Motocicletas","Cotidiano"],["🧰","Hardware","Tecnologia"],["📲","Android","Tecnologia"],["🍎","Apple","Tecnologia"],["🪟","Windows","Tecnologia"],["🐧","Linux","Tecnologia"],["🌐","Internet e redes sociais","Internet"],["📸","Influenciadores","Internet"],["💬","Gírias da internet","Internet"],["🧵","Cultura pop","Entretenimento"],["🎨","Design","Humanas"],["🎹","Instrumentos musicais","Entretenimento"],["🎼","Teoria musical","Entretenimento"],["🎧","Álbuns e músicas","Entretenimento"],["🎻","Música clássica","Entretenimento"],["🎙️","Podcasts","Entretenimento"],["📜","Ditados populares","Conhecimento"],["🧠","Psicologia","Humanas"],["🧑‍🏫","Educação","Conhecimento"],["🧮","Raciocínio rápido","Exatas"],["🧪","Método científico","Ciências"],["🌌","Universo","Ciências"],["🌙","Sistema solar","Ciências"],["☀️","Sol e estrelas","Ciências"],["🧊","Estados da matéria","Ciências"],["🌡️","Termodinâmica","Ciências"],["⚡","Eletricidade","Ciências"],["🧲","Magnetismo","Ciências"],["🧼","Química do dia a dia","Ciências"],["🧬","Genética","Ciências"],["🦠","Vírus e bactérias","Ciências"],["🦋","Insetos","Natureza"],["🦈","Vida marinha","Natureza"],["🦁","Mamíferos","Natureza"],["🦎","Répteis","Natureza"],["🌾","Agricultura","Natureza"],["🌲","Biomas","Natureza"],["🌵","Desertos","Natureza"],["❄️","Polos e geleiras","Natureza"],["🌪️","Fenômenos naturais","Natureza"],["🧭","Exploradores","História"],["🏰","Castelos","História"],["🛡️","Guerras históricas","História"],["📜","Brasil Império","História"],["🏙️","Brasil contemporâneo","História"],["⛵","Grandes navegações","História"],["🏛️","Roma antiga","História"],["🏺","Grécia antiga","História"],["🗿","Civilizações antigas","História"],["🎖️","História militar","História"],["🧑‍🚀","Astronautas","Ciências"],["🌏","Ásia","Geografia"],["🌍","África","Geografia"],["🌎","Américas","Geografia"],["🇪🇺","Europa","Geografia"],["🧊","Antártida","Geografia"],["🏳️","Bandeiras do mundo","Geografia"],["💱","Moedas","Conhecimento"],["🗓️","Datas importantes","Conhecimento"],["📏","Unidades de medida","Exatas"],["🔠","Ortografia","Conhecimento"],["📝","Gramática","Conhecimento"],["📚","Autores brasileiros","Literatura"],["📕","Clássicos da literatura","Literatura"],["✍️","Poesia","Literatura"],["🎬","Diretores de cinema","Cinema"],["🏅","Premiações","Entretenimento"],["📺","TV brasileira","Entretenimento"],["🎞️","Animações","Entretenimento"],["🧸","Desenhos animados","Entretenimento"],["🦊","Pokémon","Games"],["🧱","Lego","Games"],["🏰","Jogos de estratégia","Games"],["🏎️","Jogos de corrida","Games"],["🧟","Jogos de terror","Games"],["🎲","Jogos de tabuleiro","Jogos"],["🃏","Cartas","Jogos"],["🧠","Enigmas","Jogos"],["🕵️","Crimes fictícios","Entretenimento"],["🧴","Beleza","Cotidiano"],["🧹","Casa e limpeza","Cotidiano"],["🧳","Viagens","Cotidiano"],["🧯","Segurança","Cotidiano"],["🚑","Primeiros socorros","Cotidiano"],["🧑‍🍳","Gastronomia","Cotidiano"],["🥗","Nutrição básica","Cotidiano"],["🏋️","Academia","Esportes"],["🚴","Ciclismo","Esportes"],["🏂","Esportes de inverno","Esportes"],["🎣","Pesca","Cotidiano"],["⛺","Sobrevivência","Cotidiano"],["🧭","Orientação","Cotidiano"],["🧑‍🔬","Cientistas","Ciências"],["🧑‍🎨","Artistas famosos","Humanas"],["🏢","Empresas","Conhecimento"],["📦","Logística","Conhecimento"],["🧑‍⚖️","Ética","Humanas"],["🗨️","Comunicação","Humanas"],["🧠","Pensamento crítico","Humanas"],["🪙","Finanças pessoais","Conhecimento"],["🧾","Impostos","Conhecimento"],["📣","Marketing","Conhecimento"],["🧑‍💼","Carreira","Conhecimento"],["🧑‍🔧","Profissões","Conhecimento"],["🌐","Cultura mundial","Humanas"],["🎎","Cultura japonesa","Humanas"],["🪇","Cultura brasileira","Humanas"],["🧉","Sul do Brasil","Geografia"],["🌵","Nordeste do Brasil","Geografia"],["🌳","Norte do Brasil","Geografia"],["🏞️","Centro-Oeste do Brasil","Geografia"],["🏖️","Sudeste do Brasil","Geografia"],["🧩","Pegadinhas","Jogos"],["🤯","Impossível","Jogos"],["🎭","Verdadeiro ou falso","Jogos"],["🧠","Conhecimentos gerais","Conhecimento"],["🎯","Quiz relâmpago","Jogos"]
-];
-const bank=[
-{c:"Futebol",d:"easy",q:"Qual seleção venceu a Copa do Mundo de 2022?",a:["Argentina","França","Brasil","Croácia"],k:0,e:"A Argentina conquistou o título no Catar, derrotando a França na final."},
-{c:"Futebol",d:"medium",q:"Qual clube é conhecido como 'The Reds' na Inglaterra?",a:["Chelsea","Liverpool","Arsenal","Tottenham"],k:1,e:"Liverpool é tradicionalmente chamado de The Reds."},
-{c:"Futebol",d:"hard",q:"Qual país sediou a primeira Copa do Mundo, em 1930?",a:["Itália","Brasil","Uruguai","França"],k:2,e:"O Uruguai sediou e também venceu a primeira edição."},
-{c:"Futebol",d:"insane",q:"Qual clube venceu a primeira edição da Copa dos Campeões da Europa, em 1956?",a:["Milan","Real Madrid","Benfica","Barcelona"],k:1,e:"O Real Madrid venceu o Stade de Reims na decisão de 1956."},
-{c:"Futebol",d:"impossible",q:"Qual seleção eliminou o Brasil na Copa de 1982?",a:["Itália","Alemanha Ocidental","Argentina","França"],k:0,e:"A Itália venceu por 3 a 2 no jogo conhecido como Tragédia do Sarriá."},
-{c:"Matemática",d:"easy",q:"Quanto é 12 × 8?",a:["86","96","108","88"],k:1,e:"12 vezes 8 é 96."},
-{c:"Matemática",d:"medium",q:"Qual é a raiz quadrada de 225?",a:["12","13","15","25"],k:2,e:"15 × 15 = 225."},
-{c:"Matemática",d:"hard",q:"Se x + 7 = 19, quanto vale 3x?",a:["30","33","36","39"],k:2,e:"x = 12, portanto 3x = 36."},
-{c:"Matemática",d:"insane",q:"Qual é a soma dos ângulos internos de um hexágono?",a:["540°","600°","720°","900°"],k:2,e:"(6 − 2) × 180° = 720°."},
-{c:"Matemática",d:"impossible",q:"Qual é o menor número primo maior que 100?",a:["101","103","107","109"],k:0,e:"101 é primo e é o primeiro primo após 100."},
-{c:"Ciência",d:"easy",q:"Qual planeta é conhecido como planeta vermelho?",a:["Vênus","Marte","Júpiter","Mercúrio"],k:1,e:"O óxido de ferro na superfície dá a Marte sua aparência avermelhada."},
-{c:"Ciência",d:"medium",q:"Qual organela é frequentemente chamada de usina de energia da célula?",a:["Ribossomo","Lisossomo","Mitocôndria","Núcleo"],k:2,e:"A mitocôndria participa da produção de ATP."},
-{c:"Ciência",d:"hard",q:"Qual elemento químico tem símbolo W?",a:["Tungstênio","Vanádio","Ítrio","Zinco"],k:0,e:"W vem de wolfram, nome histórico do tungstênio."},
-{c:"Ciência",d:"insane",q:"Qual é a unidade SI de capacitância elétrica?",a:["Henry","Farad","Weber","Tesla"],k:1,e:"A capacitância é medida em farads (F)."},
-{c:"Ciência",d:"impossible",q:"Qual partícula mediadora está associada à interação forte?",a:["Fóton","Glúon","Bóson W","Gráviton"],k:1,e:"Glúons são os bósons mediadores da interação forte."},
-{c:"Geografia",d:"easy",q:"Qual é a capital do Japão?",a:["Seul","Pequim","Tóquio","Bangkok"],k:2,e:"Tóquio é a capital japonesa."},
-{c:"Geografia",d:"medium",q:"Qual é o maior país do mundo em área territorial?",a:["Canadá","China","Estados Unidos","Rússia"],k:3,e:"A Rússia é o maior país em extensão territorial."},
-{c:"Geografia",d:"hard",q:"Qual destes países não tem saída para o mar?",a:["Vietnã","Laos","Tailândia","Camboja"],k:1,e:"O Laos é um país sem litoral no Sudeste Asiático."},
-{c:"Geografia",d:"insane",q:"Qual é a capital do Cazaquistão?",a:["Almaty","Astana","Tashkent","Bishkek"],k:1,e:"Astana voltou a ser o nome da capital em 2022."},
-{c:"Geografia",d:"impossible",q:"Qual país possui o enclave de Cabinda?",a:["Angola","Moçambique","Namíbia","República do Congo"],k:0,e:"Cabinda é uma província de Angola separada do restante do território."},
-{c:"Games",d:"easy",q:"Qual empresa criou Minecraft?",a:["Valve","Mojang","Epic Games","Ubisoft"],k:1,e:"Minecraft foi criado por Markus Persson e desenvolvido pela Mojang."},
-{c:"Games",d:"medium",q:"Qual é o nome do protagonista de The Legend of Zelda?",a:["Zelda","Ganon","Link","Epona"],k:2,e:"O herói jogável da série é Link. Zelda é a princesa."},
-{c:"Games",d:"hard",q:"Em qual ano o primeiro PlayStation foi lançado no Japão?",a:["1992","1994","1996","1998"],k:1,e:"O PlayStation original chegou ao Japão em dezembro de 1994."},
-{c:"Games",d:"insane",q:"Qual estúdio desenvolveu Hollow Knight?",a:["Supergiant Games","Team Cherry","Playdead","Motion Twin"],k:1,e:"Hollow Knight foi criado pelo estúdio australiano Team Cherry."},
-{c:"Games",d:"impossible",q:"Qual era o codinome do Nintendo GameCube durante seu desenvolvimento?",a:["Dolphin","Revolution","Ultra","Project Cafe"],k:0,e:"Dolphin era o codinome do console antes do lançamento."},
-{c:"Tecnologia",d:"easy",q:"O que significa a sigla CPU?",a:["Central Processing Unit","Computer Personal Utility","Core Program Unit","Central Power User"],k:0,e:"CPU significa Unidade Central de Processamento."},
-{c:"Tecnologia",d:"medium",q:"Qual linguagem é executada nativamente pelos navegadores?",a:["C","Java","JavaScript","Swift"],k:2,e:"JavaScript é a linguagem de programação nativa dos navegadores."},
-{c:"Tecnologia",d:"hard",q:"Qual destes padrões está associado ao Wi-Fi 6?",a:["802.11ac","802.11ax","802.11n","802.11g"],k:1,e:"Wi-Fi 6 corresponde ao padrão IEEE 802.11ax."},
-{c:"Tecnologia",d:"insane",q:"Quantos bits tem um endereço IPv6?",a:["32","64","128","256"],k:2,e:"Um endereço IPv6 possui 128 bits."},
-{c:"Tecnologia",d:"impossible",q:"Qual estrutura de dados segue o princípio LIFO?",a:["Fila","Pilha","Árvore B","Grafo"],k:1,e:"LIFO significa último a entrar, primeiro a sair: comportamento de uma pilha."},
-{c:"História",d:"easy",q:"Em que ano ocorreu a Independência do Brasil?",a:["1808","1822","1889","1500"],k:1,e:"A Independência foi proclamada em 7 de setembro de 1822."},
-{c:"História",d:"medium",q:"Qual civilização construiu Machu Picchu?",a:["Maia","Asteca","Inca","Olmeca"],k:2,e:"Machu Picchu é um sítio arqueológico da civilização inca."},
-{c:"História",d:"hard",q:"Qual tratado encerrou oficialmente a guerra entre Brasil e Paraguai?",a:["Tratado de Madri","Tratado de Petrópolis","Tratado de Paz de 1872","Tratado de Tordesilhas"],k:2,e:"O tratado de paz entre Brasil e Paraguai foi assinado em 1872."},
-{c:"História",d:"insane",q:"Quem foi o primeiro imperador romano?",a:["Júlio César","Nero","Augusto","Trajano"],k:2,e:"Augusto foi o primeiro imperador de Roma."},
-{c:"História",d:"impossible",q:"Em qual ano caiu Constantinopla para os otomanos?",a:["1204","1347","1453","1492"],k:2,e:"A cidade caiu em 1453, sob o sultão Mehmed II."},
-{c:"Memes",d:"easy",q:"Na internet brasileira, o que geralmente significa 'LMAO'?",a:["Uma risada intensa","Estou atrasado","Não entendi","Até amanhã"],k:0,e:"LMAO é uma sigla em inglês usada para expressar que algo é muito engraçado."},
-{c:"Memes",d:"medium",q:"O que é um 'rickroll'?",a:["Um tipo de desafio de dança","Uma pegadinha com vídeo/música inesperada","Um filtro de imagem","Um jogo de corrida"],k:1,e:"É uma brincadeira que leva alguém ao clipe de Never Gonna Give You Up."},
-{c:"Memes",d:"hard",q:"Qual personagem ficou associado ao meme 'This is fine'?",a:["Um cachorro sentado no fogo","Um gato assustado","Um sapo de gravata","Um pato"],k:0,e:"O desenho de KC Green mostra um cão tomando café em uma sala em chamas."},
-{c:"Cinema",d:"easy",q:"Qual filme apresenta o personagem Darth Vader?",a:["Star Wars","Star Trek","Duna","Blade Runner"],k:0,e:"Darth Vader é um dos personagens centrais de Star Wars."},
-{c:"Cinema",d:"medium",q:"Quem dirigiu o filme Titanic de 1997?",a:["Steven Spielberg","James Cameron","Ridley Scott","Peter Jackson"],k:1,e:"James Cameron dirigiu Titanic."},
-{c:"Cinema",d:"hard",q:"Qual foi o primeiro longa-metragem de animação da Disney?",a:["Pinóquio","Fantasia","Branca de Neve e os Sete Anões","Bambi"],k:2,e:"Branca de Neve e os Sete Anões estreou em 1937."},
-{c:"Música",d:"easy",q:"Quantas cordas tem um violão tradicional?",a:["4","5","6","7"],k:2,e:"O violão tradicional mais comum possui seis cordas."},
-{c:"Música",d:"medium",q:"Qual banda lançou o álbum The Dark Side of the Moon?",a:["The Beatles","Pink Floyd","Queen","Led Zeppelin"],k:1,e:"O álbum foi lançado pelo Pink Floyd em 1973."},
-{c:"Música",d:"hard",q:"Qual compositor escreveu As Quatro Estações?",a:["Mozart","Beethoven","Vivaldi","Bach"],k:2,e:"Antonio Vivaldi compôs o conjunto de concertos."},
-{c:"Biologia",d:"easy",q:"Qual é o maior órgão do corpo humano?",a:["Fígado","Pele","Pulmão","Coração"],k:1,e:"A pele é o maior órgão do corpo humano."},
-{c:"Biologia",d:"medium",q:"Quantos pares de cromossomos normalmente existem em células humanas somáticas?",a:["22","23","24","46"],k:1,e:"São 23 pares, totalizando 46 cromossomos."},
-{c:"Biologia",d:"hard",q:"Qual base nitrogenada aparece no RNA no lugar da timina?",a:["Citosina","Uracila","Guanina","Adenina"],k:1,e:"No RNA, a uracila ocupa o lugar da timina."},
-{c:"Inglês",d:"easy",q:"Qual é a tradução de 'apple'?",a:["Laranja","Maçã","Pera","Uva"],k:1,e:"Apple significa maçã."},
-{c:"Inglês",d:"medium",q:"Qual é o passado simples de 'to buy'?",a:["Buyed","Bought","Brought","Buying"],k:1,e:"O passado simples de buy é bought."},
-{c:"Lógica",d:"easy",q:"Se todos os bloops são razzies e todos os razzies são luzzies, então todos os bloops são…",a:["Luzzies","Razzies apenas","Nenhum","Impossível saber"],k:0,e:"A relação transitiva garante que todos os bloops são luzzies."},
-{c:"Lógica",d:"medium",q:"Qual número completa a sequência: 2, 6, 12, 20, 30, ...?",a:["36","40","42","44"],k:2,e:"As diferenças são 4, 6, 8, 10 e depois 12. Resultado: 42."},
-{c:"Bandeiras",d:"easy",q:"Qual país tem uma folha de bordo em sua bandeira?",a:["Austrália","Canadá","Dinamarca","Suíça"],k:1,e:"A folha de bordo é o símbolo central da bandeira canadense."},
-{c:"Carros",d:"medium",q:"Qual fabricante produz o modelo Corolla?",a:["Honda","Toyota","Nissan","Hyundai"],k:1,e:"O Corolla é um modelo da Toyota."},
-{c:"Astronomia",d:"medium",q:"Qual é a estrela mais próxima da Terra?",a:["Sirius","Próxima Centauri","Sol","Alpha Centauri A"],k:2,e:"O Sol é a estrela mais próxima da Terra."},
-{c:"Brasil",d:"medium",q:"Qual é o estado brasileiro cuja capital é Florianópolis?",a:["Paraná","Rio Grande do Sul","Santa Catarina","São Paulo"],k:2,e:"Florianópolis é a capital de Santa Catarina."},
-{c:"Pegadinhas",d:"easy",q:"Quantos meses do ano têm 28 dias?",a:["1","2","6","12"],k:3,e:"Todos os 12 meses têm pelo menos 28 dias. A pegadinha está no 'têm'."},
-{c:"Pegadinhas",d:"medium",q:"Um avião cai exatamente na fronteira entre dois países. Onde enterram os sobreviventes?",a:["No país A","No país B","Na fronteira","Não enterram sobreviventes"],k:3,e:"Sobreviventes não são enterrados."}
-];
-const labels={easy:"Fácil",medium:"Médio",hard:"Difícil",insane:"Insano",impossible:"Impossível"};
-const state={category:"Futebol",difficulty:"medium",mode:"classic",questions:[],index:0,score:0,lives:3,answered:false,seconds:20,timer:null,history:JSON.parse(localStorage.getItem("qv_history")||"[]"),seen:JSON.parse(localStorage.getItem("qv_seen")||"{}"),stats:JSON.parse(localStorage.getItem("qv_stats")||'{"played":0,"correct":0,"best":0}'),director:JSON.parse(localStorage.getItem("qv_director")||'{"answers":[],"byCategory":{}}'),questionStarted:0,sound:localStorage.getItem("qv_sound")!=="off"};
-const $=s=>document.querySelector(s);const shuffle=a=>[...a].sort(()=>Math.random()-.5);
-function toast(t){const el=$("#toast");el.textContent=t;el.classList.remove("hidden");setTimeout(()=>el.classList.add("hidden"),2300)}
-function save(){localStorage.setItem("qv_history",JSON.stringify(state.history.slice(0,12)));localStorage.setItem("qv_seen",JSON.stringify(state.seen));localStorage.setItem("qv_stats",JSON.stringify(state.stats));localStorage.setItem("qv_director",JSON.stringify(state.director))}function show(id){["home","quiz","profile","credits"].forEach(x=>$("#"+x).classList.toggle("hidden",x!==id));document.querySelectorAll("[data-nav]").forEach(b=>b.classList.toggle("active",b.dataset.nav===id));window.scrollTo({top:0,behavior:"smooth"});if(id==="profile")renderProfile()}
-function renderFilters(){const groups=["Todos",...new Set(categoryNames.map(x=>x[2]).filter(Boolean))].sort((a,b)=>a==="Todos"?-1:a.localeCompare(b,"pt-BR"));$("#filters").innerHTML=groups.map((g,i)=>'<button class="chip '+(i===0?"active":"")+'" data-filter="'+g+'">'+g+'</button>').join("");$("#filters").querySelectorAll("button").forEach(b=>b.onclick=()=>{document.querySelectorAll(".chip").forEach(x=>x.classList.remove("active"));b.classList.add("active");renderCategories(b.dataset.filter)})}function renderCategories(filter="Todos"){const q=$("#search").value.toLowerCase().trim();const items=categoryNames.filter(x=>(filter==="Todos"||x[2]===filter)&&x[1].toLowerCase().includes(q));$("#categoryCount").textContent=items.length+" temas";$("#categories").innerHTML=items.map(x=>'<button class="tile" data-cat="'+x[1]+'"><span class="emoji">'+x[0]+'</span><strong>'+x[1]+'</strong><small>'+x[2]+'</small></button>').join("")||'<div class="empty">Nenhum tema encontrado. Tente outra busca.</div>';$("#categories").querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>start(b.dataset.cat));renderDirector()}
-function directorInsight(category){const recent=(state.director.answers||[]).slice(-30);if(recent.length<5)return{title:"Calibrando seu perfil",text:"O diretor precisa de mais "+(5-recent.length)+" respostas para começar a identificar seu ritmo."};const accuracy=recent.filter(x=>x.ok).length/recent.length;const avg=recent.reduce((n,x)=>n+x.ms,0)/recent.length;const cat=state.director.byCategory[category];let title,text;if(accuracy>=.82){title="Você está em fase de evolução";text="Aproveitamento recente de "+Math.round(accuracy*100)+"%. O diretor vai elevar gradualmente a exigência."}else if(accuracy<.48){title="Hora de consolidar a base";text="Aproveitamento recente de "+Math.round(accuracy*100)+"%. O diretor recomenda reforçar fundamentos e revisar explicações."}else{title="Desempenho em construção";text="Você está com "+Math.round(accuracy*100)+"% de acertos. O diretor manterá desafios equilibrados."}if(avg<6500)text+=" Seu tempo médio está rápido ("+(avg/1000).toFixed(1)+"s), então ele também observa sua precisão sob pressão.";if(cat&&cat.count>=3)text+=" Neste tema, seu aproveitamento é "+Math.round(cat.correct/cat.count*100)+"%.";return{title,text}}
-function renderDirector(){if(!$("#directorPanel"))return;const x=directorInsight(state.category);$("#directorTitle").textContent=x.title;$("#directorText").textContent=x.text}
-function directorDifficulty(base){const recent=(state.director.answers||[]).slice(-20);if(recent.length<8)return base;const rate=recent.filter(x=>x.ok).length/recent.length;const levels=["easy","medium","hard","insane","impossible"];let i=levels.indexOf(base);if(rate>=.85)i=Math.min(4,i+1);else if(rate<.42)i=Math.max(0,i-1);return levels[i]}function start(category,mode="classic"){state.category=category;state.mode=mode;const requested=$("#difficulty").value;state.difficulty=directorDifficulty(requested);let pool=bank.filter(x=>x.c.toLowerCase()===category.toLowerCase()&&x.d===state.difficulty);if(pool.length<4)pool=bank.filter(x=>x.c.toLowerCase()===category.toLowerCase());if(!pool.length){pool=bank.filter(x=>x.d===state.difficulty);toast("Este tema ainda não tem perguntas próprias. Abrindo um mix do mesmo nível.");}const key=category+"|"+state.difficulty;const seen=state.seen[key]||[];let fresh=pool.filter(x=>!seen.includes(x.q));if(!fresh.length){state.seen[key]=[];fresh=pool;toast("Novo ciclo! As perguntas foram liberadas novamente.");}state.questions=shuffle(fresh).slice(0,mode==="infinite"?fresh.length:Math.min(10,fresh.length));state.index=0;state.score=0;state.lives=3;state.answered=false;state.seconds=20;show("quiz");renderQuestion()}function renderQuestion(){clearInterval(state.timer);const box=$("#quizbox");if(state.index>=state.questions.length||state.lives<=0){finish();return}const q=state.questions[state.index];state.answered=false;state.seconds=20;state.questionStarted=performance.now();const count=state.questions.length;box.innerHTML='<div class="quiz-tools"><button class="sound-toggle" id="soundToggle" aria-pressed="'+state.sound+'">'+(state.sound?"♫ Som ligado":"♫ Som desligado")+'</button></div><div class="quiztop"><span>'+state.category+' · '+labels[state.difficulty]+'</span><span>'+(state.mode==="survival"?"❤️ ".repeat(state.lives):"Pergunta "+(state.index+1)+" de "+count)+'</span></div><div class="progress"><i style="width:'+((state.index/count)*100)+'%"></i></div><div class="qmeta">'+(state.mode==="timed"?"⏱️ "+state.seconds+" segundos":"✦ Desafio "+labels[state.difficulty])+'</div><h2 class="question">'+q.q+'</h2><div class="answers">'+shuffle(q.a.map((v,i)=>({v,correct:i===q.k}))).map((a,i)=>'<button class="answer" data-answer="'+i+'"><span class="letter">'+String.fromCharCode(65+i)+'</span><span>'+a.v+'</span></button>').join("")+'</div><div id="feedback" class="feedback hidden"></div><div class="quizactions"><button class="ghost" id="quit">Sair</button><button class="primary hidden" id="next">Próxima pergunta →</button></div>';box.querySelectorAll("[data-answer]").forEach((b,i)=>b.onclick=()=>answer(i));$("#soundToggle").onclick=()=>{state.sound=!state.sound;$("#soundToggle").textContent=state.sound?"♫ Som ligado":"♫ Som desligado";$("#soundToggle").setAttribute("aria-pressed",String(state.sound));setSound(state.sound)};$("#quit").onclick=()=>{clearInterval(state.timer);show("home")};if(state.mode==="timed"){let lastSecond=20,beat=0;const deadline=performance.now()+20000;state.timer=setInterval(()=>{const remaining=deadline-performance.now();state.seconds=Math.max(0,Math.ceil(remaining/1000));if(state.seconds<lastSecond){lastSecond=state.seconds;if(state.seconds>5)QVAudio.play(beat++%2?"tock":"tick");else if(state.seconds>0)QVAudio.play("urgentTick")}const meta=box.querySelector(".qmeta");if(meta){meta.textContent=state.seconds<=5?"⚠ "+state.seconds+"s · ACELERANDO":"◷ "+state.seconds+"s · CONTRA O TEMPO";meta.classList.toggle("timer-urgent",state.seconds<=5)}if(state.seconds<=0){clearInterval(state.timer);answer(-1)}},80)}}
-/* Procedural audio engine: original synthesized cues, no external files. */
-const QVAudio={
- ctx:null,master:null,
- unlock(){try{const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return Promise.resolve(false);if(!this.ctx){this.ctx=new AC();this.master=this.ctx.createGain();this.master.gain.value=.72;this.master.connect(this.ctx.destination)}return this.ctx.state==="running"?Promise.resolve(true):this.ctx.resume().then(()=>this.ctx.state==="running").catch(()=>false)}catch(e){return Promise.resolve(false)}},
- tone(freq,at,dur,wave="sine",vol=.1,endFreq=null){if(!this.ctx||this.ctx.state!=="running"||!state.sound)return;const c=this.ctx,o=c.createOscillator(),g=c.createGain();o.type=wave;o.frequency.setValueAtTime(Math.max(30,freq),at);if(endFreq)o.frequency.exponentialRampToValueAtTime(Math.max(30,endFreq),at+dur);g.gain.setValueAtTime(.0001,at);g.gain.exponentialRampToValueAtTime(Math.max(.0002,vol),at+.008);g.gain.exponentialRampToValueAtTime(.0001,at+dur);o.connect(g);g.connect(this.master);o.start(at);o.stop(at+dur+.025)},
- noise(at,dur,vol=.04,filter=1400){if(!this.ctx||this.ctx.state!=="running"||!state.sound)return;const c=this.ctx,n=Math.floor(c.sampleRate*dur),b=c.createBuffer(1,n,c.sampleRate),d=b.getChannelData(0);for(let i=0;i<n;i++)d[i]=(Math.random()*2-1)*(1-i/n);const src=c.createBufferSource(),f=c.createBiquadFilter(),g=c.createGain();src.buffer=b;f.type="lowpass";f.frequency.value=filter;g.gain.setValueAtTime(vol,at);g.gain.exponentialRampToValueAtTime(.0001,at+dur);src.connect(f);f.connect(g);g.connect(this.master);src.start(at);src.stop(at+dur)},
- play(name){if(!state.sound||!this.ctx)return;if(this.ctx.state!=="running"){this.unlock().then(ok=>{if(ok&&state.sound)this.play(name)});return}const t=this.ctx.currentTime+.012;const seq=notes=>notes.forEach(([f,dt,d,w,v,end])=>this.tone(f,t+dt,d,w,v,end));switch(name){
- case "click":seq([[720,0,.045,"sine",.035,560]]);break;
- case "tick":seq([[1120,0,.035,"sine",.055,860]]);break;
- case "tock":seq([[850,0,.045,"triangle",.06,620]]);break;
- case "urgentTick":seq([[1320,0,.055,"square",.045,980],[760,.075,.035,"sine",.025,620]]);break;
- case "select":seq([[520,0,.07,"triangle",.055,760]]);break;
- case "toggle":seq([[430,0,.055,"sine",.04],[690,.055,.07,"sine",.04]]);break;
- case "correct":seq([[660,0,.12,"sine",.085],[880,.105,.13,"sine",.085],[1180,.21,.2,"triangle",.07]]);break;
- case "wrong":seq([[260,0,.16,"triangle",.07,185],[185,.12,.19,"sawtooth",.035,130]]);break;
- case "timeout":this.noise(t,.22,.045,850);seq([[170,0,.26,"triangle",.07,90]]);break;
- case "next":seq([[480,0,.07,"sine",.04],[640,.07,.09,"sine",.045]]);break;
- case "finish":seq([[523,0,.14,"sine",.07],[659,.14,.14,"sine",.07],[784,.28,.16,"sine",.07],[1047,.44,.3,"triangle",.065]]);break;
- case "level":seq([[392,0,.11,"triangle",.055],[587,.1,.11,"triangle",.06],[784,.2,.18,"sine",.07]]);break;
- case "back":seq([[520,0,.09,"triangle",.04,360]]);break;
- case "error":this.noise(t,.12,.035,500);seq([[220,0,.16,"square",.025,160]]);break;
- }}
-};
-function syncSoundButtons(){const label=state.sound?"♫ Som ligado":"♫ Som desligado";["#globalSound","#soundToggle"].forEach(sel=>{const b=$(sel);if(b){b.textContent=label;b.setAttribute("aria-pressed",String(state.sound))}})}
-function setSound(on){state.sound=!!on;localStorage.setItem("qv_sound",state.sound?"on":"off");if(state.sound){QVAudio.unlock();QVAudio.play("toggle")}syncSoundButtons()}
-function playResult(ok){QVAudio.play(ok?"correct":"wrong")}
-function celebrate(){let layer=$("#fx-layer");if(!layer){layer=document.createElement("div");layer.id="fx-layer";document.body.appendChild(layer)}for(let i=0;i<42;i++){const p=document.createElement("i");p.className="fx-particle";p.style.left=(Math.random()*100)+"%";p.style.background=["#57d6ad","#78a8ff","#a78bfa","#f0d17a","#ff718b"][i%5];p.style.setProperty("--drift",((Math.random()-.5)*220)+"px");p.style.animationDelay=(Math.random()*.22)+"s";layer.appendChild(p);setTimeout(()=>p.remove(),1700)}}function answer(i){if(state.answered)return;state.answered=true;clearInterval(state.timer);const q=state.questions[state.index];const buttons=[...$("#quizbox").querySelectorAll(".answer")];const chosen=i<0?null:buttons[i];let correct=false;buttons.forEach(b=>{const txt=b.querySelector("span:last-child").textContent;if(txt===q.a[q.k])b.classList.add("correct")});if(chosen){const txt=chosen.querySelector("span:last-child").textContent;correct=txt===q.a[q.k];if(!correct)chosen.classList.add("wrong")}const elapsed=Math.max(500,Math.round(performance.now()-state.questionStarted));state.director.answers.push({ok:correct,ms:elapsed,category:state.category,difficulty:state.difficulty,at:Date.now()});state.director.answers=state.director.answers.slice(-100);const cat=state.director.byCategory[state.category]||(state.director.byCategory[state.category]={count:0,correct:0});cat.count++;if(correct)cat.correct++;if(correct){state.score++;playResult(true);celebrate()}else{if(state.mode==="survival")state.lives--;QVAudio.play(i<0?"timeout":"wrong")}const fb=$("#feedback");fb.classList.remove("hidden");fb.innerHTML=(correct?"<b style='color:var(--green)'>Resposta certa!</b> ":"<b style='color:var(--red)'>"+(i<0?"Tempo esgotado.":"Não foi dessa vez.")+"</b> ")+"<span>"+q.e+"</span><div style='margin-top:7px;font-size:11px;opacity:.75'>"+(correct?"Boa precisão.":"Use a explicação para aprender com o erro.")+" · "+(elapsed/1000).toFixed(1)+"s</div>";buttons.forEach(b=>b.disabled=true);$("#next").classList.remove("hidden");$("#next").onclick=()=>{QVAudio.play("next");state.index++;if(state.mode==="infinite"&&state.index>=state.questions.length){state.questions=shuffle(bank.filter(x=>x.c===state.category));state.index=0}renderQuestion()};if(state.mode==="survival"&&state.lives<=0)$("#next").textContent="Ver resultado";save();renderDirector()}function finish(){clearInterval(state.timer);const pct=Math.round(state.score/Math.max(1,state.questions.length)*100);state.stats.played++;state.stats.correct+=state.score;state.stats.best=Math.max(state.stats.best,pct);const key=state.category+"|"+state.difficulty;state.seen[key]=[...(state.seen[key]||[]),...state.questions.map(x=>x.q)];state.history.unshift({category:state.category,mode:state.mode,score:state.score,total:state.questions.length,pct,date:new Date().toLocaleDateString("pt-BR")});save();$("#quizbox").innerHTML='<div class="result"><div class="eyebrow">Desafio concluído</div><div class="score">'+pct+'%</div><h2>'+(pct>=80?"Mandou bem!":pct>=50?"Boa tentativa!":"Hora de revanche?")+'</h2><p>Você acertou <b>'+state.score+'</b> de '+state.questions.length+' perguntas em '+state.category+'.</p><div class="result-actions"><button class="primary" id="again">Jogar novamente</button><button class="secondary" id="back">Escolher outro tema</button></div></div>';if(pct>=80){QVAudio.play("finish");celebrate()}else QVAudio.play("back");$("#again").onclick=()=>start(state.category,state.mode);$("#back").onclick=()=>show("home");renderDirector()}function renderProfile(){const s=state.stats;$("#profileStats").innerHTML='<div class="profilecard"><b>'+s.played+'</b><span class="muted">Desafios concluídos</span></div><div class="profilecard"><b>'+s.correct+'</b><span class="muted">Respostas certas</span></div><div class="profilecard"><b>'+s.best+'%</b><span class="muted">Melhor aproveitamento</span></div>';$("#history").innerHTML=state.history.length?state.history.map(h=>'<div class="mode" style="margin-top:10px;display:flex;justify-content:space-between;gap:10px;align-items:center"><div><b>'+h.category+'</b><p>'+h.date+' · '+h.score+'/'+h.total+' acertos</p></div><strong>'+h.pct+'%</strong></div>').join(""):'<div class="empty">Seus resultados aparecerão aqui depois do primeiro desafio.</div>'}
-document.querySelectorAll("[data-nav]").forEach(b=>b.onclick=()=>{QVAudio.play("select");show(b.dataset.nav)});document.querySelectorAll("[data-mode]").forEach(b=>b.onclick=()=>{QVAudio.play("select");start("Conhecimentos gerais",b.dataset.mode)});$("#quickStart").onclick=()=>{QVAudio.play("select");start("Futebol")};$("#dailyStart").onclick=()=>{QVAudio.play("level");const day=Math.floor(Date.now()/86400000);const cats=["Futebol","Matemática","Ciência","Geografia","Games","Tecnologia"];start(cats[day%cats.length],"classic")};$("#search").addEventListener("input",()=>renderCategories(document.querySelector(".chip.active")?.dataset.filter||"Todos"));$("#resetProgress").onclick=()=>{QVAudio.play("error");if(confirm("Apagar todo o seu progresso salvo neste aparelho?")){localStorage.removeItem("qv_history");localStorage.removeItem("qv_seen");localStorage.removeItem("qv_stats");state.history=[];state.seen={};state.stats={played:0,correct:0,best:0};renderProfile()}};$("#globalSound").onclick=()=>setSound(!state.sound);
-document.addEventListener("pointerdown",e=>{const b=e.target.closest("button");if(!b)return;QVAudio.unlock();if(!state.sound)return;if(b.matches(".answer"))QVAudio.play("select");else if(b.id==="globalSound"||b.id==="soundToggle"||b.id==="next"){}else QVAudio.play("click")},true);
-document.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" ")QVAudio.unlock()},true);
-document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"&&QVAudio.ctx&&state.sound)QVAudio.unlock()});
-syncSoundButtons();renderFilters();renderCategories();
-</script></body></html>
+/* EDITE estes dados para personalizar a vitrine. Não publique telefone ou produtos fictícios. */
+const STORE={name:"Vitrine de Ofertas",city:"Pato Branco",state:"PR",whatsapp:""};
+const PRODUCTS=[];
+const money=v=>new Intl.NumberFormat("pt-BR",{style:"currency",currency:"BRL"}).format(v);
+const wa=(text="Olá! Vi sua vitrine e gostaria de mais informações.")=>STORE.whatsapp?"https://wa.me/"+STORE.whatsapp.replace(/\D/g,"")+"?text="+encodeURIComponent(text):"#contato";
+document.title=STORE.name+" | Produtos";
+document.querySelector("#storeName").textContent=STORE.name;document.querySelector("#footerName").textContent=STORE.name;
+document.querySelector("#storeLocation").textContent=STORE.city+" • "+STORE.state;document.querySelector("#footerLocation").textContent=STORE.city+" • "+STORE.state;
+["headerContact","heroContact","footerContact"].forEach(id=>document.getElementById(id).href=wa());
+document.querySelector("#year").textContent=new Date().getFullYear();
+let category="Todos";
+function render(){
+ const q=document.querySelector("#search").value.trim().toLocaleLowerCase("pt-BR");
+ const items=PRODUCTS.filter(p=>(category==="Todos"||p.category===category)&&[p.name,p.description,p.category].join(" ").toLocaleLowerCase("pt-BR").includes(q));
+ document.querySelector("#resultCount").textContent=items.length+" "+(items.length===1?"produto":"produtos");
+ document.querySelector("#catalog").innerHTML=items.length?items.map(p=>'<article class="product"><div class="photo">'+(p.image?'<img src="'+p.image+'" alt="'+p.name.replace(/"/g,"&quot;")+'" loading="lazy">':'<span class="photo-placeholder">▧</span>')+'<span class="status '+(p.sold?"sold":"")+'">'+(p.sold?"Vendido":"Disponível")+'</span></div><div class="product-info"><span class="category">'+p.category+'</span><h3>'+p.name+'</h3><p class="description">'+p.description+'</p><div class="price">'+money(p.price)+'</div><a class="btn" href="'+(p.sold?"#":wa("Olá! Tenho interesse em "+p.name+" anunciado por "+money(p.price)+"."))+'" '+(p.sold?'aria-disabled="true"':'target="_blank" rel="noopener"')+'>'+(p.sold?"Indisponível":"Tenho interesse")+'</a></div></article>').join(""):'<div class="empty"><div class="empty-icon">⌕</div><h3>'+(PRODUCTS.length?"Nenhum produto encontrado":"Estamos preparando a vitrine")+'</h3><p>'+(PRODUCTS.length?"Tente buscar por outro nome ou categoria.":"Os anúncios serão adicionados aqui em breve. Volte para conferir as novidades.")+'</p></div>';
+}
+function renderFilters(){const cats=["Todos",...new Set(PRODUCTS.map(p=>p.category))];document.querySelector("#filters").innerHTML=cats.map(c=>'<button class="filter '+(c===category?"active":"")+'" data-category="'+c.replace(/"/g,"&quot;")+'">'+c+'</button>').join("");document.querySelectorAll("[data-category]").forEach(b=>b.addEventListener("click",()=>{category=b.dataset.category;renderFilters();render()}))}
+document.querySelector("#search").addEventListener("input",render);renderFilters();render();
+</script>
+</body></html>
